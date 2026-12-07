@@ -1,0 +1,9 @@
+Öznitelik,Model,En iyi parametreler,CV M-F1,Test M-F1,Eğitim acc,Test acc,Eğitim süresi (sn),Tahmin süresi (sn)
+TF-IDF,Karar Ağaçları,"{'criterion': 'entropy', 'max_depth': 20, 'min_samples_leaf': 50}",0.7273,0.7308,0.7740,0.7320,6.3077,0.0154
+TF-IDF,Rastgele Ormanlar,"{'min_samples_leaf': 1, 'n_estimators': 500}",0.8557,0.8490,1.0000,0.8490,22.9808,0.4837
+TF-IDF,Naive Bayes,{'alpha': 0.5},0.8707,0.8662,0.9148,0.8662,0.0150,0.0030
+TF-IDF,K-En Yakın Komşu,"{'n_neighbors': 201, 'weights': 'distance'}",0.8504,0.8505,1.0000,0.8505,0.0134,2.2527
+Word2Vec,Karar Ağaçları,"{'criterion': 'gini', 'max_depth': None, 'min_samples_leaf': 100}",0.7539,0.7513,0.7939,0.7518,3.6750,0.0020
+Word2Vec,Rastgele Ormanlar,"{'min_samples_leaf': 1, 'n_estimators': 500}",0.8297,0.8302,1.0000,0.8303,17.0672,0.2586
+Word2Vec,Naive Bayes,{'var_smoothing': 1e-09},0.7618,0.7624,0.7618,0.7625,0.0410,0.0307
+Word2Vec,K-En Yakın Komşu,"{'metric': 'cosine', 'n_neighbors': 51, 'weights': 'distance'}",0.8131,0.8182,1.0000,0.8183,0.0071,1.1857

@@ -1,0 +1,11 @@
+# Veri seti Kaggle'dan indirilir, depoda tutulmaz (66 MB)
+data/
+
+# Ders materyalleri (ders sorumlusuna ait)
+NLP_D*nem_Proje.pdf
+NLP_rapor_sablon.docx
+
+# Jupyter, Python ve Office geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+~$*

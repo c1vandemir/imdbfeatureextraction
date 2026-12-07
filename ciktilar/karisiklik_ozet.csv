@@ -1,0 +1,9 @@
+Öznitelik,Model,TN,FP,FN,TP,Toplam hata,Negatif recall,Pozitif recall
+TF-IDF,Karar Ağaçları,1332,660,412,1596,1072,0.6687,0.7948
+TF-IDF,Rastgele Ormanlar,1692,300,304,1704,604,0.8494,0.8486
+TF-IDF,Naive Bayes,1705,287,248,1760,535,0.8559,0.8765
+TF-IDF,K-En Yakın Komşu,1713,279,319,1689,598,0.8599,0.8411
+Word2Vec,Karar Ağaçları,1418,574,419,1589,993,0.7118,0.7913
+Word2Vec,Rastgele Ormanlar,1622,370,309,1699,679,0.8143,0.8461
+Word2Vec,Naive Bayes,1477,515,435,1573,950,0.7415,0.7834
+Word2Vec,K-En Yakın Komşu,1674,318,409,1599,727,0.8404,0.7963
